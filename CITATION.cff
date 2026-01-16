@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Catechol Benchmark Hackathon — Hybrid Ensemble (26th/227)"
+authors:
+  - family-names: "Oguz"
+    given-names: "Ismail Can"
+date-released: 2026-01-17
+license: MIT
+keywords:
+  - Kaggle
+  - reaction yield prediction
+  - solvent effects
+  - machine learning
+  - ensemble
